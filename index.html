@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller - S.A.</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo-sidebar">Taller-S.A.</div>
+        <div class="nav-icons">
+            <div class="nav-icon" onclick="scrollToSection('hero')">🏠</div>
+            <div class="nav-icon" onclick="scrollToSection('services')">⚙️</div>
+            <div class="nav-icon" onclick="scrollToSection('products')">🛒</div>
+            <div class="nav-icon" onclick="scrollToSection('contact')">📞</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="hero-section" id="hero">
+            <div class="hero-bg"></div>
+            <div class="grid-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">✨ Tecnología de Vanguardia</div>
+                <h1 class="hero-title">SEBAS AUTOMOTRIZ</h1>
+                <p class="hero-subtitle">Innovación, precisión y excelencia en cada detalle. Transformamos tu vehículo con la más alta tecnología.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary" id="contactNow">Contactar Ahora</a>
+                    <a href="#services" class="btn-secondary">Ver Servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Años Experiencia</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Clientes Felices</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfacción</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Soporte</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="section-header">
+                <div class="section-tag">Nuestros Servicios</div>
+                <h2 class="section-title">Excelencia en Cada Servicio</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrapper">🔧</div>
+                    <h3 class="service-title">Mantenimiento Total</h3>
+                    <p class="service-description">Revisión exhaustiva y mantenimiento preventivo con equipos de última generación.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">⚡</div>
+                    <h3 class="service-title">Diagnóstico Digital</h3>
+                    <p class="service-description">Escaneo computarizado completo para detectar cualquier anomalía en tu vehículo.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">🔩</div>
+                    <h3 class="service-title">Reparación Motor</h3>
+                    <p class="service-description">Especialistas en reparación y reconstrucción de motores de alta performance.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">🛞</div>
+                    <h3 class="service-title">Sistema de Frenos</h3>
+                    <p class="service-description">Tu seguridad primero. Servicio completo de frenos y sistemas de frenado.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">❄️</div>
+                    <h3 class="service-title">Climatización</h3>
+                    <p class="service-description">Mantenimiento y reparación de sistemas A/C con tecnología de punta.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">🔋</div>
+                    <h3 class="service-title">Sistema Eléctrico</h3>
+                    <p class="service-description">Diagnóstico y reparación de toda la electrónica de tu vehículo.</p>
+                    <a href="#" class="service-link">Más información →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-header">
+                <div class="section-tag">Productos</div>
+                <h2 class="section-title">Productos Disponibles</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-id="p1" data-name="Aceite Sintético 5W-30" data-price="29.99">
+                    <div class="product-img">🛢️</div>
+                    <h3 class="product-title">Aceite Sintético 5W-30</h3>
+                    <div class="product-price">S/.29.99</div>
+                    <label class="option-label">Presentación:
+                        <select class="product-options">
+                            <option value="0" data-label="1L">1L</option>
+                            <option value="40" data-label="4L">4L (+$40)</option>
+                            <option value="60" data-label="5L">5L (+$60)</option>
+                        </select>
+                    </label>
+                    <button class="add-to-cart btn-primary">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-id="p2" data-name="Filtro de Aire Premium" data-price="15.50">
+                    <div class="product-img">🫧</div>
+                    <h3 class="product-title">Filtro de Aire Premium</h3>
+                    <div class="product-price">S/.15.50</div>
+                    <label class="option-label">Modelo:
+                        <select class="product-options">
+                            <option value="0" data-label="Estándar">Estándar</option>
+                            <option value="5" data-label="Sport">Sport (+$5)</option>
+                            <option value="10" data-label="Heavy Duty">Heavy Duty (+$10)</option>
+                        </select>
+                    </label>
+                    <button class="add-to-cart btn-primary">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-id="p3" data-name="Juego de Pastillas de Freno" data-price="45.00">
+                    <div class="product-img">🛞</div>
+                    <h3 class="product-title">Juego de Pastillas de Freno</h3>
+                    <div class="product-price">S/.45.00</div>
+                    <label class="option-label">Tipo:
+                        <select class="product-options">
+                            <option value="0" data-label="Standard">Standard</option>
+                            <option value="10" data-label="Ceramic">Ceramic (+$10)</option>
+                            <option value="20" data-label="Performance">Performance (+$20)</option>
+                        </select>
+                    </label>
+                    <button class="add-to-cart btn-primary">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-id="p4" data-name="Batería 12V 60Ah" data-price="89.90">
+                    <div class="product-img">🔋</div>
+                    <h3 class="product-title">Batería 12V 60Ah</h3>
+                    <div class="product-price">S/.89.90</div>
+                    <label class="option-label">Garantía:
+                        <select class="product-options">
+                            <option value="0" data-label="12 meses">12 meses</option>
+                            <option value="15" data-label="24 meses">24 meses (+$15)</option>
+                            <option value="30" data-label="36 meses">36 meses (+$30)</option>
+                        </select>
+                    </label>
+                    <button class="add-to-cart btn-primary">Agregar al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials removed as requested -->
+
+        <section class="cta-section" id="contact">
+            <div class="cta-glow"></div>
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para la Experiencia SEBAS AUTOMOTRIZ?</h2>
+                <p class="cta-text">Agenda tu cita hoy y descubre por qué somos el taller automotriz líder en innovación y calidad de servicio.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary" id="contactNowAlt">Contactar Ahora</a>
+                    <a href="#" class="btn-secondary">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registro modal -->
+        <div class="modal" id="registerModal" aria-hidden="true">
+            <div class="modal-backdrop" id="modalBackdrop"></div>
+            <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                <div class="modal-header">
+                    <h3 id="modalTitle">Registro - Contacto</h3>
+                    <button id="closeModal">✖</button>
+                </div>
+                <form id="registerForm" class="register-form">
+                    <label>Nombre completo
+                        <input type="text" id="regName" required placeholder="Tu nombre completo">
+                    </label>
+                    <label>Correo electrónico
+                        <input type="email" id="regEmail" required placeholder="tucorreo@ejemplo.com">
+                    </label>
+                    <label>Teléfono
+                        <input type="tel" id="regPhone" placeholder="+51 9XXXXXXXX">
+                    </label>
+                    <label>Contraseña
+                        <input type="password" id="regPassword" required minlength="6" placeholder="6+ caracteres">
+                    </label>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Registrarme</button>
+                        <button type="button" id="cancelRegister" class="btn-secondary">Cancelar</button>
+                    </div>
+                    <div id="registerMsg" class="register-msg" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">MOTOTECH</div>
+                    <p class="footer-description">Tu socio de confianza en servicio automotriz de élite. Innovación, precisión y excelencia desde 2009.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Mantenimiento</a></li>
+                        <li><a href="#">Diagnóstico</a></li>
+                        <li><a href="#">Reparaciones</a></li>
+                        <li><a href="#">Emergencias</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Compañía</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Nosotros</a></li>
+                        <li><a href="#">Equipo</a></li>
+                        <li><a href="#">Carreras</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">913 300 583</a></li>
+                        <li><a href="#">sebasautomotriz.@gmail.com</a></li>
+                        <li><a href="#">Av. Principal 456</a></li>
+                        <li><a href="#">Lun-Vie: 8AM-6PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 SebasAutomotriz. Todos los derechos reservados.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">𝕏</a>
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">yt</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Carrito UI -->
+    <div class="cart-button" id="cartButton">🛒 <span id="cart-count">0</span></div>
+
+    <div class="cart-panel" id="cartPanel" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="closeCart">✖</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cartTotal">$0.00</span></div>
+            <div class="cart-actions">
+                <button id="clearCart" class="btn-secondary">Vaciar</button>
+                <button id="checkout" class="btn-primary">Pagar</button>
+            </div>
+        </div>
+    </div>
+     
+    <body>
+  
+
+    <script src="script.js"></script>
+</body>
+</html>
